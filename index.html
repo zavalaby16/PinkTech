@@ -226,4 +226,148 @@
   .li-primary:hover {
     background: #141216;
     border-color: #141216;
-    box-shadow: 8px 8px 0px rgba(200, 75, 
+    box-shadow: 8px 8px 0px rgba(200, 75, 118, 0.45);
+  }
+
+  .li-primary .name {
+    color: #FFFFFF;
+  }
+
+  /* Botón secundario cuadrado sobresaliente */
+  .li-secondary {
+    background: var(--surface);
+    border: 1px solid var(--border-subtle);
+    color: var(--charcoal);
+    box-shadow: 6px 6px 0px rgba(34, 32, 36, 0.12);
+  }
+
+  .li-secondary:hover {
+    background: #FFFFFF;
+    border-color: var(--border-accent);
+    box-shadow: 8px 8px 0px rgba(34, 32, 36, 0.16);
+  }
+
+  .li-secondary .name {
+    color: var(--charcoal);
+  }
+
+  /* Tarjeta de misión cuadrada sobresaliente con hojas */
+  .mission-wrap {
+    position: relative;
+    margin-top: 26px;
+  }
+
+  .twig-outline {
+    position: absolute;
+    color: var(--leaf-green);
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  .twig-mission-left {
+    width: 42px;
+    height: 42px;
+    top: -15px;
+    left: -14px;
+    transform: rotate(-18deg);
+  }
+
+  .mission {
+    position: relative;
+    z-index: 1;
+    background: var(--surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0px;
+    padding: 20px 22px;
+    box-shadow: 6px 6px 0px rgba(34, 32, 36, 0.12);
+  }
+
+  .mission-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--pink-rose);
+    letter-spacing: 0.2px;
+    margin-bottom: 8px;
+  }
+
+  .mission-text {
+    font-size: 13.5px;
+    color: var(--charcoal-soft);
+    line-height: 1.65;
+  }
+
+  .mission-text b {
+    color: var(--charcoal);
+    font-weight: 700;
+  }
+
+  footer {
+    margin-top: 28px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--charcoal-soft);
+    letter-spacing: 0.6px;
+    opacity: 0.85;
+  }
+
+  @media (max-width: 400px) {
+    body { padding: 36px 16px 44px; }
+    .avatar { width: 110px; height: 110px; font-size: 32px; }
+    .twig-mission-left { left: -10px; width: 38px; height: 38px; }
+    h1 { font-size: 33px; }
+    .link-btn { padding: 15px 42px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="page">
+
+    <div class="avatar">💻💗</div>
+    <div class="micro-tag">Recursos digitales • Productividad • Tecnología</div>
+
+    <h1>Pink<span>Tech</span></h1>
+    <div class="tagline">✨ Tecnología para chicas creativas</div>
+
+    <div class="icon-row">
+      <a href="https://www.instagram.com/pinktekchs?igsh=MWlyejNxcG1henR5Zw%3D%3D&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.7"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.threads.com/@pinktekchs?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener" aria-label="Threads">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12.2 21.8c-2.7 0-4.8-.9-6.3-2.6-1.4-1.6-2.1-3.9-2.1-6.9v-.6c0-3 .7-5.3 2.1-6.9 1.5-1.7 3.6-2.6 6.3-2.6 2.5 0 4.5.8 6 2.3 1.3 1.4 2.1 3.3 2.3 5.6l-2.1.2c-.2-1.8-.7-3.2-1.7-4.2-1-1.1-2.5-1.6-4.4-1.6-2 0-3.6.7-4.7 1.9-1 1.2-1.6 3-1.6 5.3v.6c0 2.3.5 4.1 1.6 5.3 1.1 1.3 2.7 1.9 4.7 1.9 1.7 0 3.1-.4 4-1.3.9-.8 1.4-2 1.4-3.3 0-.9-.2-1.6-.7-2.1-.4-.5-1-.8-1.7-1-.1 1.1-.4 2-1 2.7-.7.8-1.7 1.2-2.9 1.2-1 0-1.9-.3-2.5-.9-.6-.6-.9-1.4-.9-2.3 0-1 .4-1.8 1.1-2.4.7-.6 1.7-.9 2.9-.9.6 0 1.1.1 1.6.2 0-.6-.2-1.1-.5-1.4-.4-.4-1-.6-1.7-.6-1.1 0-2 .4-2.6 1.2l-1.7-1.2c.9-1.3 2.4-2 4.3-2 1.5 0 2.7.4 3.5 1.3.7.7 1.1 1.7 1.2 2.9 1.2.3 2.1.9 2.8 1.7.8.9 1.2 2.1 1.2 3.5 0 2-.7 3.6-2.1 4.8-1.3 1.2-3.1 1.8-5.2 1.8zm-.5-8.9c-.6 0-1.1.1-1.4.4-.3.3-.5.6-.5 1 0 .4.1.7.4.9.3.2.6.3 1.1.3.6 0 1.1-.2 1.4-.6.3-.4.5-1 .5-1.8-.5-.1-1-.2-1.5-.2z" fill="currentColor"/></svg>
+      </a>
+      <a href="https://pin.it/55K5QOxiG" target="_blank" rel="noopener" aria-label="Pinterest">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C6.5 2 3 5.7 3 10.2c0 2.6 1.4 4.7 3.5 5.5.3.1.4 0 .5-.3l.3-1.2c.1-.3 0-.4-.1-.6-.5-.6-.8-1.4-.8-2.5 0-3.3 2.5-6.2 6.4-6.2 3.5 0 5.5 2.1 5.5 5 0 3.7-1.7 6.9-4.1 6.9-1.4 0-2.4-1.1-2.1-2.5.4-1.7 1.2-3.5 1.2-4.7 0-1.1-.6-2-1.8-2-1.4 0-2.6 1.5-2.6 3.4 0 1.2.4 2.1.4 2.1l-1.6 6.9c-.5 2-.1 4.4 0 4.7 0 .2.2.2.3.1.1-.2 1.7-2.1 2.2-4.1l.9-3.4c.4.8 1.7 1.6 3.1 1.6 4.1 0 6.8-3.7 6.8-8.6C21.7 5.3 17.7 2 12 2z" fill="currentColor"/></svg>
+      </a>
+    </div>
+
+    <div class="links">
+      <a class="link-btn li-primary" href="https://pinktechgirl.gumroad.com/l/modofreelance" target="_blank" rel="noopener">
+        <div class="ic">🎁</div>
+        <div class="name">Descargar gratis</div>
+      </a>
+      <a class="link-btn li-secondary" href="https://pinktechgirl.gumroad.com/" target="_blank" rel="noopener">
+        <div class="ic">📚</div>
+        <div class="name">Explorar recursos</div>
+      </a>
+    </div>
+
+    <div class="mission-wrap">
+      <svg class="twig-outline twig-mission-left" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M8 40C17 31 27 21 40 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M16 32C13 24 16 16 23 12C24 19 21 27 16 32Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+        <path d="M18 30C26 32 33 29 37 22C30 21 23 24 18 30Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+        <path d="M28 20C28 13 33 8 40 8C40 15 35 20 28 20Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+      </svg>
+      <div class="mission">
+        <div class="mission-title">💗 Nuestra misión</div>
+        <div class="mission-text">Hacer que la tecnología sea <b>más simple, accesible y bonita</b>, con recursos y herramientas para quienes quieren aprender creando.</div>
+      </div>
+    </div>
+
+    <footer>💞 PinkTech</footer>
+
+  </div>
+
+</body>
+</html>
