@@ -316,9 +316,162 @@
       max-width: 100%;
     }
   }
+     /* Hoja de bienvenida y guía de uso */
+    .welcome-sheet {
+      max-width: 820px;
+      margin: 0 auto 36px auto;
+      background: var(--paper);
+      border: 1.5px solid var(--charcoal);
+      box-shadow: 6px 6px 0px var(--charcoal);
+      padding: 36px 32px;
+      position: relative;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .welcome-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--pink-rose);
+      background: var(--pink-tint);
+      border: 1px solid var(--pink-rose);
+      padding: 4px 10px;
+      margin-bottom: 14px;
+    }
+
+    .welcome-title {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--charcoal);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .welcome-title span {
+      color: var(--pink-rose);
+    }
+
+    .welcome-intro {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--charcoal-soft);
+      margin-bottom: 24px;
+      max-width: 640px;
+    }
+
+    .welcome-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .welcome-step {
+      background: var(--cream);
+      border: 1.5px solid var(--charcoal);
+      box-shadow: 4px 4px 0px var(--charcoal);
+      padding: 16px;
+    }
+
+    .welcome-step-num {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--leaf-green);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .welcome-step h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--charcoal);
+      margin-bottom: 6px;
+    }
+
+    .welcome-step p {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--charcoal-soft);
+    }
+
+    .welcome-note {
+      background: var(--pink-tint);
+      border-left: 3px solid var(--leaf-green);
+      padding: 12px 16px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--charcoal);
+      margin-bottom: 22px;
+    }
+
+    .welcome-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--charcoal-soft);
+    }
+
+    .welcome-footer a {
+      color: var(--pink-rose);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    @media print {
+      .welcome-sheet {
+        margin-bottom: 0;
+        box-shadow: none;
+      }
+    }
 </style>
 </head>
 <body>
+
+   <section class="welcome-sheet">
+    <div class="welcome-tag">PinkTech · Guía de uso</div>
+    <h1 class="welcome-title">Bienvenida a tu <span>Mini Planificador Semanal</span></h1>
+    <p class="welcome-intro">
+      Esta plantilla fue creada por <strong>PinkTech</strong> para ayudarte a organizar tus ideas, proyectos y pendientes sin saturarte. Úsala impresa o desde tu tablet en apps como GoodNotes, Notability o Samsung Notes.
+    </p>
+
+    <div class="welcome-steps">
+      <div class="welcome-step">
+        <div class="welcome-step-num">Paso 01 · Enfoque</div>
+        <h3>Elige tu intención</h3>
+        <p>Define una palabra o meta central para la semana y selecciona máximo <strong>3 prioridades reales</strong> en el bloque rosa.</p>
+      </div>
+
+      <div class="welcome-step">
+        <div class="welcome-step-num">Paso 02 · Acción</div>
+        <h3>Distribuye por días</h3>
+        <p>Anota tareas concretas de lunes a domingo y guarda ideas sueltas en la caja de <em>Pendientes rápidos</em> para no perder el hilo.</p>
+      </div>
+
+      <div class="welcome-step">
+        <div class="welcome-step-num">Paso 03 · Balance</div>
+        <h3>Cierra y descansa</h3>
+        <p>Usa el bloque de <em>Descanso &amp; Reset</em> y las dos preguntas finales para celebrar avances y soltar lo que pasa a la siguiente semana.</p>
+      </div>
+    </div>
+
+    <div class="welcome-note">
+      <strong>Tip creativo:</strong> Duplica la segunda página cada domingo por la tarde para iniciar tu semana con claridad mental y espacio para crear.
+    </div>
+
+    <div class="welcome-footer">
+      <span>Creado por <strong>PinkTech</strong> — Tecnología para chicas creativas</span>
+      <span><a href="https://pinktechgirl.gumroad.com/" target="_blank" rel="noopener">pinktechgirl.gumroad.com</a></span>
+    </div>
+  </section>
 
   <main class="sheet">
     <svg class="leaf-twig" viewBox="0 0 48 48" fill="none" aria-hidden="true">
