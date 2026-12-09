@@ -331,6 +331,21 @@
       page-break-after: always;
       break-after: page;
     }
+    .welcome-twig {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      width: 44px;
+      height: 44px;
+      pointer-events: none;
+    }
+
+    @media print {
+      .welcome-twig {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
 
     .welcome-tag {
       display: inline-block;
@@ -440,6 +455,12 @@
 <body>
 
    <section class="welcome-sheet">
+      <svg class="welcome-twig" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M12 52C24 40 38 26 52 12" stroke="#138F3F" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M26 38C22 29 25 20 33 16C35 25 32 33 26 38Z" stroke="#138F3F" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M36 28C39 36 47 39 54 36C51 28 44 25 36 28Z" stroke="#138F3F" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M19 45C13 43 10 38 12 32C18 33 21 39 19 45Z" stroke="#138F3F" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
     <div class="welcome-tag">PinkTech · Guía de uso</div>
     <h1 class="welcome-title">Bienvenida a tu <span>Mini Planificador Semanal</span></h1>
     <p class="welcome-intro">
