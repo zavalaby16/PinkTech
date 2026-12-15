@@ -26,7 +26,7 @@
 
   @page {
     size: landscape;
-    margin: 8mm;
+    margin: 6mm;
   }
 
   body {
@@ -42,7 +42,7 @@
 
   /* Hoja de bienvenida y guía de uso */
   .welcome-sheet {
-    max-width: 980px;
+    max-width: 1040px;
     margin: 0 auto 36px auto;
     background: linear-gradient(155deg, #FFFFFF 55%, #FDF2F6 100%);
     border: 1.5px solid var(--charcoal);
@@ -92,7 +92,7 @@
     line-height: 1.55;
     color: var(--charcoal-soft);
     margin-bottom: 20px;
-    max-width: 720px;
+    max-width: 760px;
   }
 
   .welcome-steps {
@@ -162,7 +162,7 @@
   /* Planificador principal */
   .sheet {
     position: relative;
-    max-width: 980px;
+    max-width: 1040px;
     margin: 0 auto;
     background: var(--paper);
     border: 1px solid var(--line);
@@ -450,66 +450,87 @@
     .sheet {
       max-width: 100% !important;
       width: 100% !important;
+      min-height: 96vh !important;
       margin: 0 !important;
       box-shadow: none !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
       break-inside: avoid;
       page-break-inside: avoid;
     }
 
     .welcome-sheet {
-      padding: 18px 22px !important;
+      padding: 24px 28px !important;
       page-break-after: always !important;
       break-after: page !important;
     }
 
+    .welcome-steps {
+      flex: 1;
+      align-content: center;
+      margin-bottom: 22px !important;
+    }
+
     .welcome-step {
       box-shadow: none !important;
-      padding: 12px !important;
+      padding: 18px !important;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
     }
 
     .sheet {
-      padding: 14px 18px !important;
+      padding: 18px 24px !important;
       border: 1px solid rgba(34, 32, 36, 0.25) !important;
+      gap: 12px;
     }
 
     .header {
-      padding-bottom: 10px;
-      margin-bottom: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 0;
     }
 
     h1 {
-      font-size: 22px;
+      font-size: 24px;
     }
 
     .top-grid,
     .days-grid,
     .checkin {
-      margin-bottom: 10px;
+      margin-bottom: 0;
     }
 
-    .box,
-    .checkin {
-      padding: 9px 12px;
+    .days-grid {
+      flex: 1;
+      gap: 12px;
     }
 
     .day-card {
-      padding: 8px 10px;
-      min-height: 102px;
+      padding: 10px 12px;
+      min-height: 0;
+      height: 100%;
     }
 
     .task-rows {
-      gap: 6px;
+      gap: 8px;
+      justify-content: space-between;
     }
 
     .task-line,
     .priority-line,
     .write-line {
-      height: 12px;
+      height: 15px;
+    }
+
+    .box,
+    .checkin {
+      padding: 11px 14px;
     }
 
     .leaf-twig {
-      top: 6px;
-      right: 12px;
+      top: 8px;
+      right: 16px;
     }
   }
 </style>
