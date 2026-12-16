@@ -462,8 +462,6 @@ h1 span { color:var(--pink-rose); }
 
 /* IMPRESIÓN A4 HORIZONTAL */
 
-
-
 @media print {
   @page {
     size: A4 landscape;
@@ -488,21 +486,22 @@ h1 span { color:var(--pink-rose); }
     print-color-adjust: exact;
   }
 
-  .welcome-sheet,
+  
+.welcome-sheet,
   .sheet {
-    width: 284mm !important;
-    max-width: none !important;
-    height: 197mm !important;
-    min-height: 197mm !important;
-    margin: 0 auto !important;
-    padding: 9mm 11mm !important;
-    box-sizing: border-box !important;
-    overflow: visible !important;
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-  }
+  width: 278mm !important;
+  max-width: none !important;
+  height: 196mm !important;
+  min-height: 196mm !important;
+  margin: 0 auto !important;
+  padding: 9mm 11mm !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+  break-inside: avoid !important;
+  page-break-inside: avoid !important;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
 
   /* BIENVENIDA */
   .welcome-sheet {
