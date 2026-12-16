@@ -482,7 +482,7 @@
     }
   }
 
-  @media print {
+    @media print {
     @page {
       size: A4 landscape;
       margin: 0;
@@ -493,14 +493,18 @@
       print-color-adjust: exact !important;
     }
 
+    .bg-icon {
+      display: none !important;
+    }
+
     html,
     body {
       width: 100% !important;
-      min-height: 100% !important;
+      min-height: 0 !important;
       height: auto !important;
       margin: 0 !important;
-      padding: 5mm !important;
-      background: #FFFFFF !important;
+      padding: 3mm !important;
+      background-color: #FFFFFF !important;
       background-image: none !important;
       overflow: visible !important;
     }
@@ -508,111 +512,112 @@
     .welcome-sheet,
     .sheet {
       width: 100% !important;
-      max-width: none !important;
+      max-width: 100% !important;
+      min-width: 0 !important;
       height: auto !important;
-      min-height: 196mm !important;
+      min-height: 0 !important;
       margin: 0 !important;
-      padding: 8mm 10mm !important;
+      padding: 6mm 8mm !important;
       box-sizing: border-box !important;
       box-shadow: none !important;
+      overflow: visible !important;
       break-inside: avoid !important;
       page-break-inside: avoid !important;
     }
 
     .welcome-sheet {
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: space-between !important;
+      background-color: #FFFFFF !important;
+      background-image: none !important;
+      display: block !important;
       page-break-after: always !important;
       break-after: page !important;
     }
 
     .sheet {
+      background-color: #FFFFFF !important;
+      background-image: none !important;
+      display: block !important;
       page-break-before: auto !important;
       break-before: auto !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: space-between;
     }
 
     .welcome-steps {
-      gap: 14px;
-      margin-bottom: 18px;
-      flex: 1;
-      align-content: center;
+      gap: 10px;
+      margin-bottom: 10px;
     }
 
     .welcome-title {
-      font-size: 21px;
-      margin-bottom: 6px;
+      font-size: 20px;
+      margin-bottom: 5px;
     }
 
     .welcome-intro {
-      font-size: 12.5px;
-      line-height: 1.4;
-      margin-bottom: 12px;
+      font-size: 12px;
+      line-height: 1.35;
+      margin-bottom: 10px;
     }
 
     .welcome-step {
-      box-shadow: 4px 4px 0px var(--charcoal) !important;
-      padding: 14px 16px !important;
-      min-height: 72px;
+      background: #FAF7F4 !important;
+      box-shadow: none !important;
+      padding: 10px 12px !important;
+      min-height: 0 !important;
     }
 
     .welcome-step h3 {
-      font-size: 13px;
-      margin-bottom: 4px;
+      font-size: 12.5px;
+      margin-bottom: 3px;
     }
 
     .welcome-step p {
-      font-size: 11.5px;
-      line-height: 1.35;
+      font-size: 11px;
+      line-height: 1.3;
     }
 
     .welcome-note {
-      padding: 8px 12px;
-      font-size: 11.5px;
-      margin-bottom: 10px;
+      padding: 7px 10px;
+      font-size: 11px;
+      line-height: 1.3;
+      margin-bottom: 8px;
     }
 
     .welcome-footer {
-      padding-top: 8px;
-      font-size: 11px;
+      padding-top: 6px;
+      font-size: 10.5px;
     }
 
     .header {
-      padding-bottom: 10px;
-      margin-bottom: 10px;
+      padding-bottom: 8px;
+      margin-bottom: 8px;
     }
 
     h1 {
-      font-size: 22px;
+      font-size: 20px;
     }
 
     .top-grid,
     .days-grid,
     .checkin {
-      margin-bottom: 10px;
-      gap: 10px;
+      margin-bottom: 8px;
+      gap: 8px;
     }
 
     .days-grid {
-      grid-template-rows: repeat(2, minmax(0, 1fr));
-      flex: 1;
+      grid-template-rows: repeat(2, auto);
     }
 
     .box,
     .checkin {
-      padding: 9px 12px;
+      padding: 7px 10px;
     }
 
     .box-title {
-      margin-bottom: 6px;
-      font-size: 11px;
+      margin-bottom: 5px;
+      font-size: 10.5px;
     }
 
     .priority-list {
-      gap: 7px;
+      gap: 5px;
     }
 
     .priority-item {
@@ -620,42 +625,42 @@
     }
 
     .write-lines {
-      gap: 9px;
+      gap: 7px;
     }
 
     .day-card {
-      padding: 9px 11px;
+      padding: 7px 9px;
       min-height: 0;
       border: 1px solid var(--line);
     }
 
     .task-rows {
-      gap: 8px;
+      gap: 6px;
     }
 
     .day-header {
-      padding-bottom: 5px;
-      margin-bottom: 6px;
+      padding-bottom: 4px;
+      margin-bottom: 5px;
     }
 
     .task-line,
     .priority-line,
     .write-line {
-      height: 15px;
+      height: 12px;
     }
 
     .checkin-prompt {
-      font-size: 11.5px;
-      margin-bottom: 5px;
+      font-size: 11px;
+      margin-bottom: 4px;
     }
 
     .footer {
-      font-size: 11px;
+      font-size: 10.5px;
     }
 
     .leaf-twig {
-      top: 8px;
-      right: 14px;
+      top: 6px;
+      right: 12px;
     }
   }
 </style>
