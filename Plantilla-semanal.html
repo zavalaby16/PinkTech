@@ -529,30 +529,30 @@ h1 span { color:var(--pink-rose); }
   .leaf-twig {
     display: block !important;
   }
-
+  
   .welcome-steps {
-    flex: 1 1 auto !important;
-    display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    grid-template-rows: minmax(82mm, 1fr) !important;
-    align-content: stretch !important;
-    align-items: stretch !important;
-    gap: 14px !important;
-    margin-bottom: 16px !important;
+    flex: 1 1 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: 1fr;
+    align-content: center;
+    align-items: stretch;
+    gap: 14px;
+    margin-bottom: 16px;
   }
 
   .welcome-step {
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    height: 100% !important;
-    min-height: 82mm !important;
-    box-sizing: border-box !important;
-    background: #FAF7F4 !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 0;
+    background-color: #FAF7F4 !important;
+    background-image: none !important;
     border: 1.5px solid #222024 !important;
     box-shadow: 4px 4px 0 #222024 !important;
-    padding: 18px 17px !important;
+    padding: 17px 17px !important;
   }
+
 
   .welcome-title {
     font-size: 22px;
