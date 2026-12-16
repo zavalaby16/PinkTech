@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+l<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -41,17 +41,23 @@
   }
 
   /* Hoja de bienvenida y guía de uso */
+  
   .welcome-sheet {
     max-width: 1040px;
     margin: 0 auto 36px auto;
-    background: linear-gradient(155deg, #FFFFFF 55%, #FDF2F6 100%);
+    background:
+      radial-gradient(circle at 8% 12%, rgba(232, 167, 198, 0.22) 0 2px, transparent 3px),
+      radial-gradient(circle at 92% 18%, rgba(190, 174, 230, 0.22) 0 2px, transparent 3px),
+      radial-gradient(circle at 12% 88%, rgba(190, 174, 230, 0.18) 0 2px, transparent 3px),
+      radial-gradient(circle at 88% 85%, rgba(232, 167, 198, 0.22) 0 2px, transparent 3px),
+      linear-gradient(155deg, #FFFFFF 55%, #FDF2F6 100%);
     border: 1.5px solid var(--charcoal);
     box-shadow: 6px 6px 0px var(--charcoal);
     padding: 32px 32px 26px;
     position: relative;
     page-break-after: always;
-    break-after: page;
   }
+
 
   .welcome-twig {
     position: absolute;
