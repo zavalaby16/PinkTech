@@ -496,6 +496,9 @@
   }
 
   .welcome-sheet {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
     page-break-after: always !important;
     break-after: page !important;
   }
@@ -508,8 +511,10 @@
   }
 
   .welcome-steps {
-    gap: 10px;
-    margin-bottom: 12px;
+    gap: 14px;
+    margin-bottom: 18px;
+    flex: 1;
+    align-content: center;
   }
 
   .welcome-title {
@@ -525,7 +530,8 @@
 
   .welcome-step {
     box-shadow: none !important;
-    padding: 10px 12px !important;
+    padding: 14px 16px !important;
+    min-height: 72px;
   }
 
   .welcome-step h3 {
