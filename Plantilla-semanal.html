@@ -463,24 +463,25 @@ h1 span { color:var(--pink-rose); }
 /* IMPRESIÓN A4 HORIZONTAL */
 
 
+
 @media print {
   @page {
     size: A4 landscape;
-    margin: 0;
+    margin: 5mm;
   }
 
   html {
     color-scheme: light !important;
-    background: #FFFFFF !important;
-    width: 297mm !important;
+    background: #FFFAFC !important;
+    width: 100% !important;
   }
 
   body {
-    width: 297mm !important;
+    width: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
     color: #222024 !important;
-    background: #FFFFFF !important;
+    background: #FFFAFC !important;
     background-image: none !important;
     overflow: visible !important;
     -webkit-print-color-adjust: exact;
@@ -489,39 +490,30 @@ h1 span { color:var(--pink-rose); }
 
   .welcome-sheet,
   .sheet {
-    width: 291mm !important;
+    width: 284mm !important;
     max-width: none !important;
-    height: 204mm !important;
-    min-height: 204mm !important;
-    margin: 3mm auto !important;
+    height: 197mm !important;
+    min-height: 197mm !important;
+    margin: 0 auto !important;
     padding: 9mm 11mm !important;
     box-sizing: border-box !important;
-    overflow: hidden !important;
+    overflow: visible !important;
     break-inside: avoid !important;
     page-break-inside: avoid !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
 
+  /* BIENVENIDA */
   .welcome-sheet {
     display: flex !important;
     flex-direction: column !important;
     justify-content: space-between !important;
     background: #FFFAFC !important;
     border: 1.5px solid #222024 !important;
-    box-shadow: none !important;
+    box-shadow: 6px 6px 0 #222024 !important;
     page-break-after: always !important;
     break-after: page !important;
-  }
-
-  .sheet {
-    display: flex !important;
-    flex-direction: column !important;
-    background: #FFFFFF !important;
-    border: 1px solid #E8E3E5 !important;
-    box-shadow: none !important;
-    page-break-before: auto !important;
-    break-before: auto !important;
   }
 
   .welcome-doodles,
@@ -529,85 +521,103 @@ h1 span { color:var(--pink-rose); }
   .leaf-twig {
     display: block !important;
   }
-  
+
   .welcome-steps {
-    flex: 1 1 auto;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: 1fr;
-    align-content: center;
-    align-items: stretch;
-    gap: 14px;
-    margin-bottom: 16px;
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    grid-template-rows: auto !important;
+    align-items: stretch !important;
+    gap: 16px !important;
+    margin-bottom: 16px !important;
   }
 
   .welcome-step {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 0;
-    background-color: #FAF7F4 !important;
-    background-image: none !important;
+    display: block !important;
+    min-height: 0 !important;
+    height: auto !important;
+    background: #FAF7F4 !important;
     border: 1.5px solid #222024 !important;
     box-shadow: 4px 4px 0 #222024 !important;
-    padding: 17px 17px !important;
+    padding: 16px !important;
   }
 
+  .welcome-tag {
+    font-size: 11px;
+    margin-bottom: 10px;
+  }
 
   .welcome-title {
-    font-size: 22px;
-    margin-bottom: 7px;
+    font-size: 25px !important;
+    line-height: 1.25;
+    margin-bottom: 9px;
   }
 
   .welcome-intro {
-    font-size: 12.5px;
-    line-height: 1.4;
-    margin-bottom: 12px;
+    font-size: 13.5px !important;
+    line-height: 1.5;
+    margin-bottom: 16px;
+  }
+
+  .welcome-step-num {
+    font-size: 11px;
+    margin-bottom: 6px;
   }
 
   .welcome-step h3 {
-    font-size: 13px;
+    font-size: 14px !important;
     margin-bottom: 6px;
   }
 
   .welcome-step p {
-    font-size: 11.5px;
-    line-height: 1.4;
+    font-size: 12.5px !important;
+    line-height: 1.45;
   }
 
   .welcome-note {
     background: #FDF2F6 !important;
-    padding: 9px 13px;
-    font-size: 11.5px;
-    margin-bottom: 10px;
+    border-left: 3px solid #138F3F !important;
+    padding: 11px 15px;
+    font-size: 12.5px;
+    margin-bottom: 14px;
   }
 
   .welcome-footer {
-    padding-top: 8px;
-    font-size: 11px;
+    padding-top: 10px;
+    font-size: 11.5px;
+  }
+
+  /* PLANIFICADOR */
+  .sheet {
+    display: flex !important;
+    flex-direction: column !important;
+    background: #FFFEFF !important;
+    border: 1px solid #E8DDE2 !important;
+    box-shadow: 7px 7px 0 rgba(34,32,36,.10) !important;
+    page-break-before: auto !important;
+    break-before: auto !important;
   }
 
   .header {
-    padding-bottom: 9px;
-    margin-bottom: 10px;
+    padding-bottom: 11px;
+    margin-bottom: 12px;
   }
 
   h1 {
-    font-size: 22px;
+    font-size: 25px;
   }
 
   .top-grid {
-    margin-bottom: 10px;
-    gap: 10px;
+    margin-bottom: 12px;
+    gap: 12px;
   }
 
   .box,
   .checkin {
-    padding: 9px 12px;
+    padding: 11px 14px;
   }
 
   .box {
-    background: #FFFFFF !important;
+    background: #FFFEFF !important;
   }
 
   .box-highlight {
@@ -615,8 +625,8 @@ h1 span { color:var(--pink-rose); }
   }
 
   .box-title {
-    margin-bottom: 6px;
-    font-size: 11px;
+    margin-bottom: 7px;
+    font-size: 11.5px;
   }
 
   .priority-list {
@@ -628,31 +638,35 @@ h1 span { color:var(--pink-rose); }
   }
 
   .days-grid {
-    flex: 1;
+    flex: 1 1 auto;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     grid-template-rows: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-    margin-bottom: 10px;
+    gap: 11px;
+    margin-bottom: 12px;
   }
 
   .day-card {
     min-height: 0;
     padding: 10px 11px;
-    border: 1px solid #DCD6D9 !important;
+    border: 1px solid #E5DCE0 !important;
     background: #FFFFFF !important;
   }
 
   .day-card.weekend-accent {
-    background: #FCF9FA !important;
+    background: #FCF5F8 !important;
   }
 
   .day-header {
-    padding-bottom: 5px;
+    padding-bottom: 6px;
     margin-bottom: 7px;
   }
 
   .day-name {
-    font-size: 12px;
+    font-size: 12.5px;
+  }
+
+  .day-date {
+    font-size: 11px;
   }
 
   .task-rows {
@@ -675,12 +689,12 @@ h1 span { color:var(--pink-rose); }
   }
 
   .checkin-prompt {
-    font-size: 11.5px;
+    font-size: 12px;
     margin-bottom: 5px;
   }
 
   .footer {
-    font-size: 10.5px;
+    font-size: 11px;
   }
 
   .leaf-twig {
@@ -688,6 +702,7 @@ h1 span { color:var(--pink-rose); }
     right: 12px;
   }
 }
+
 </style>
 </head>
 
